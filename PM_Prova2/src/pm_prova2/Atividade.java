@@ -71,6 +71,6 @@ public abstract class Atividade {
 
     public abstract void exibirDetalhes();
 
-    public abstract boolean permiteCertificado();
+    public abstract boolean atividadeColetiva();
 }
    
